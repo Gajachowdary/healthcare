@@ -1,16 +1,29 @@
-# React + Vite
+# Healthcare Support System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, AI-powered healthcare support platform designed to connect patients with medical resources and volunteers.
 
-Currently, two official plugins are available:
+## 🚀 Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Frontend Framework**: [React](https://react.dev/) + [Vite](https://vitejs.dev/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Routing**: [React Router](https://reactrouter.com/)
+- **AI Integration**: [Hugging Face Inference API](https://huggingface.co/docs/api-inference/index) (providing intelligent chatbot support)
 
-## React Compiler
+## 💡 AI Implementation Idea
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The core AI feature is an intelligent **Healthcare Assistant Chatbot**. 
 
-## Expanding the ESLint configuration
+- **Purpose**: To provide preliminary triage and answer general health-related queries.
+- **Mechanism**: specific prompts to a Large Language Model (LLM) via Hugging Face to simulate a medical assistant.
+- **Goal**: Reduce the burden on human support staff by handling routine inquiries and collecting initial patient symptoms before handoff.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🤝 NGO Use-Case
+
+This platform is specifically designed to support Non-Governmental Organizations (NGOs) in the healthcare sector:
+
+1.  **Volunteer Mobilization**: A dedicated portal for volunteers to register and offer their services (medical or general support).
+2.  **Resource Allocation**: efficiently matches patient needs with available volunteer skills and resources.
+3.  **Emergency Response**: Quick access to helpline numbers and emergency support, crucial for NGOs operating in crisis zones or underserved areas.
+4.  **Data Management**: Streamlined registration for patients and volunteers, replacing paper-based systems with a digital dashboard.
